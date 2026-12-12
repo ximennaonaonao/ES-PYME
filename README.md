@@ -6,7 +6,7 @@
 
 ## Qué muestra la edición del 12 de diciembre de 2026
 
-El año común de importaciones es **2024**. Para WDI y la OCDE se tomó la observación más reciente de cada mercado y cada serie dentro de 2020–2024. Las fechas de consulta y de observación se conservan por separado. Estas conclusiones corresponden a la configuración incluida y pueden cambiar al actualizarla.
+El año común de importaciones es **2024**. En la consulta de diciembre, 60 mercados cubrían la cesta de ese año frente a 57 en 2025. Para WDI y la OCDE se tomó la observación más reciente de cada mercado y cada serie dentro de 2020–2025. Las fechas de consulta y de observación se conservan por separado. Estas conclusiones corresponden a la configuración incluida y pueden cambiar al actualizarla.
 
 | Perfil | Destinos con puesto | Primeros tres, por orden | Escenarios |
 |---|---:|---|---:|
@@ -15,7 +15,7 @@ El año común de importaciones es **2024**. Para WDI y la OCDE se tomó la obse
 | Tecnología asistiva | 56 | Alemania, Francia, Países Bajos | 12 |
 | Dispositivos inteligentes | 57 | Singapur, Alemania, Países Bajos | 8 |
 
-**Alemania obtiene 94,43 sobre 100** en el perfil general y conserva el primer puesto en los 18 escenarios. Países Bajos y Francia se alternan en los puestos 2 y 3. Conviene estudiar ambos antes de elegir uno por una diferencia inferior a medio punto. En dispositivos inteligentes, el primer puesto de Singapur requiere validar qué parte de sus compras corresponde al producto de la pyme y qué parte se reexporta.
+**Alemania obtiene 94,43 sobre 100** en el perfil general y conserva el primer puesto en los 18 escenarios. Países Bajos y Francia mantienen los puestos 2 y 3, separados por 0,73 puntos. En tecnología asistiva, Francia adelanta a Países Bajos. En dispositivos inteligentes, el primer puesto de Singapur requiere validar qué parte de sus compras corresponde al producto de la pyme y qué parte se reexporta.
 
 ![Diez mercados con mayor índice general](docs/charts/general/ranking.svg)
 
@@ -45,21 +45,21 @@ El universo de [config/markets.csv](config/markets.csv) comprende los **27 miemb
 
 | Campo en mercados | Serie y unidad | Mercados con dato |
 |---|---|---:|
-| `gdp` | [WDI NY.GDP.PCAP.CD](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2020:2024&format=json&per_page=2000) · PIB por habitante, USD corrientes | 65 |
-| `age65` | [WDI SP.POP.65UP.TO.ZS](https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?date=2020:2024&format=json&per_page=2000) · población de 65 años o más, % del total | 65 |
-| `health` | [WDI SH.XPD.CHEX.GD.ZS](https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?date=2020:2024&format=json&per_page=2000) · gasto sanitario corriente, % del PIB | 64 |
+| `gdp` | [WDI NY.GDP.PCAP.CD](https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2020:2025&format=json&per_page=2000) · PIB por habitante, USD corrientes | 65 |
+| `age65` | [WDI SP.POP.65UP.TO.ZS](https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?date=2020:2025&format=json&per_page=2000) · población de 65 años o más, % del total | 65 |
+| `health` | [WDI SH.XPD.CHEX.GD.ZS](https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?date=2020:2025&format=json&per_page=2000) · gasto sanitario corriente, % del PIB | 64 |
 | `customs` | [WDI LP.LPI.CUST.XQ](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/LP.LPI.CUST.XQ) · eficiencia del despacho aduanero, de 1 a 5 | 63 |
 | `logistics` | [WDI LP.LPI.OVRL.XQ](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/LP.LPI.OVRL.XQ) · desempeño logístico global, de 1 a 5 | 63 |
 | `hs_847950` | [UN Comtrade 8479.50](https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&cmdCode=847950&flowCode=M&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true) · robots industriales de esta subpartida, USD | 60 |
 | `hs_9021` | [UN Comtrade 9021](https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&cmdCode=9021&flowCode=M&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true) · ortopedia, prótesis, audífonos y otras ayudas, USD | 60 |
 | `hs_8543` | [UN Comtrade 8543](https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&cmdCode=8543&flowCode=M&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true) · aparatos eléctricos con función propia sin otra clasificación en el capítulo, USD | 60 |
-| `oecd` | [OCDE SHA HC52](https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile) · gasto en aparatos terapéuticos y otros bienes médicos duraderos, USD PPA por habitante a precios corrientes | 35 |
+| `oecd` | [OCDE SHA HC52](https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile) · gasto en aparatos terapéuticos y otros bienes médicos duraderos, USD PPA por habitante a precios corrientes | 35 |
 
-**Banco Mundial.** El adaptador consulta la [API de indicadores](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures) y verifica la fuente WDI, el indicador y la integridad de la respuesta. El PIB es de 2024 salvo Cuba, cuyo último dato de la ventana es de 2020. La población es de 2024. El gasto sanitario corresponde a 2023 o 2024. El año de ambas series LPI es 2022 en la API, año del trabajo de campo de la edición 2023. El LPI global ya incorpora aduanas. Ponderar ambos destaca deliberadamente el despacho fronterizo y genera solapamiento.
+**Banco Mundial.** El adaptador consulta la [API de indicadores](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures) y verifica la fuente WDI, el indicador y la integridad de la respuesta. El PIB es de 2025 salvo en Cuba (2020) y Emiratos Árabes Unidos (2024). La población es de 2025. El gasto sanitario corresponde a 2023 o 2024. El año de ambas series LPI es 2022 en la API, año del trabajo de campo de la edición 2023. El LPI global ya incorpora aduanas. Ponderar ambos destaca deliberadamente el despacho fronterizo y genera solapamiento.
 
 **UN Comtrade.** La [vista previa pública](https://comtrade.un.org/es/api-docs) permite consultar sin clave hasta 500 registros. El adaptador solicita un año y un código por consulta, para todos los declarantes. Usa bienes anuales, clasificación HS, importación `M`, socio mundo `0`, segundo socio `0`, aduanas totales `C00`, transporte total `0` y `primaryValue` en USD corrientes. Rechaza respuestas posiblemente truncadas, mezcladas o duplicadas. Identifica países por `reporterISO`, ya que algunos códigos numéricos de Comtrade difieren de los territoriales. Los 180 importes de esta edición usan H6. Algunos importes son agregaciones de subpartidas realizadas por la ONU. La valoración puede variar entre CIF y FOB.
 
-**OCDE.** El adaptador usa la [API SDMX](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html), cuentas de salud, función HC52, todos los esquemas de financiación y proveedores. Hay 34 valores de 2024 y uno de 2023. Se conserva el dato como contexto sin darle peso, dada su cobertura. La marca P indica provisionalidad, B ruptura de serie y D diferencia de definición. Los indicadores en paridad de poder adquisitivo no se suman a los importes de comercio.
+**OCDE.** El adaptador usa la [API SDMX](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html), cuentas de salud, función HC52, todos los esquemas de financiación y proveedores. Hay 6 valores de 2025, 28 de 2024 y uno de 2023. Se conserva el dato como contexto sin darle peso, dada su cobertura. La marca P indica provisionalidad, B ruptura de serie y D diferencia de definición. Los indicadores en paridad de poder adquisitivo no se suman a los importes de comercio.
 
 ### Datos ausentes
 
@@ -95,7 +95,7 @@ En el perfil general, las compras internacionales reciben un 45 % y la capacidad
 
 Se modifica un solo peso efectivo cada vez, multiplicándolo por 0,8 o 1,2. Se vuelven a dividir **todos** los pesos por la nueva suma. Un peso base del 20 % que aumenta un 20 % relativo pasa a `24 / 104 = 23,08 %`. La muestra, los percentiles y las condiciones de cobertura permanecen fijos. Cuando hay varias partidas, se añaden dos escenarios sobre el bloque `imports` completo que conservan las proporciones internas.
 
-En el perfil general se prueban ocho pesos individuales en dos sentidos y dos cambios de bloque. Al reducir el bloque comercial, su peso final es 39,56 % y la India baja del puesto 30 al 34. Al aumentarlo, llega a 49,54 % y la India sube al 26. Las diferencias de puesto ayudan a identificar decisiones que dependen de las prioridades de la empresa.
+En el perfil general se prueban ocho pesos individuales en dos sentidos y dos cambios de bloque. Al reducir el bloque comercial, su peso final es 39,56 % y la India baja del puesto 31 al 34. Al aumentarlo, llega a 49,54 % y la India sube al 26. Las diferencias de puesto ayudan a identificar decisiones que dependen de las prioridades de la empresa.
 
 ![Variación de las posiciones globales](docs/charts/general/sensibilidad.svg)
 

@@ -4,7 +4,7 @@
     "key": "oecd",
     "value": 405.433,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -14,7 +14,7 @@
     "key": "oecd",
     "value": 375.504,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -24,7 +24,7 @@
     "key": "oecd",
     "value": 168.877,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -34,7 +34,7 @@
     "key": "oecd",
     "value": 51.167,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -44,7 +44,7 @@
     "key": "oecd",
     "value": 40.879,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": "P"
@@ -54,7 +54,7 @@
     "key": "oecd",
     "value": 77.159,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -62,19 +62,19 @@
   {
     "iso3": "DNK",
     "key": "oecd",
-    "value": 346.287,
-    "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "value": 357.222,
+    "year": 2025,
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
-    "flags": null
+    "flags": "P"
   },
   {
     "iso3": "SVK",
     "key": "oecd",
     "value": 304.12,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -84,7 +84,7 @@
     "key": "oecd",
     "value": 218.885,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -94,7 +94,7 @@
     "key": "oecd",
     "value": 311.288,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -104,7 +104,7 @@
     "key": "oecd",
     "value": 89.706,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -114,7 +114,7 @@
     "key": "oecd",
     "value": 150.501,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": "P"
@@ -122,19 +122,19 @@
   {
     "iso3": "FRA",
     "key": "oecd",
-    "value": 444.053,
-    "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "value": 451.914,
+    "year": 2025,
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
-    "flags": null
+    "flags": "P"
   },
   {
     "iso3": "GRC",
     "key": "oecd",
     "value": 92.129,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -144,7 +144,7 @@
     "key": "oecd",
     "value": 83.006,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -154,7 +154,7 @@
     "key": "oecd",
     "value": 89.922,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -162,19 +162,19 @@
   {
     "iso3": "ITA",
     "key": "oecd",
-    "value": 150.211,
-    "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "value": 149.458,
+    "year": 2025,
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
-    "flags": null
+    "flags": "P"
   },
   {
     "iso3": "LVA",
     "key": "oecd",
     "value": 108.168,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -184,7 +184,7 @@
     "key": "oecd",
     "value": 161.285,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": "B"
@@ -192,19 +192,19 @@
   {
     "iso3": "LUX",
     "key": "oecd",
-    "value": 185.566,
-    "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "value": 198.281,
+    "year": 2025,
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
-    "flags": null
+    "flags": "P"
   },
   {
     "iso3": "MLT",
     "key": "oecd",
     "value": 257.384,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": "P"
@@ -212,19 +212,19 @@
   {
     "iso3": "NLD",
     "key": "oecd",
-    "value": 298.756,
-    "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "value": 304.392,
+    "year": 2025,
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
-    "flags": null
+    "flags": "P"
   },
   {
     "iso3": "POL",
     "key": "oecd",
     "value": 84.952,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -234,7 +234,7 @@
     "key": "oecd",
     "value": 218.928,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -244,7 +244,7 @@
     "key": "oecd",
     "value": 109.244,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -254,7 +254,7 @@
     "key": "oecd",
     "value": 51.399,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -264,7 +264,7 @@
     "key": "oecd",
     "value": 202.553,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -274,7 +274,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -284,7 +284,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -294,7 +294,7 @@
     "key": "oecd",
     "value": 40.627,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -304,7 +304,7 @@
     "key": "oecd",
     "value": 32.5,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": "D"
@@ -314,7 +314,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -324,7 +324,7 @@
     "key": "oecd",
     "value": 82.751,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -334,7 +334,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -344,7 +344,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -354,7 +354,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -364,7 +364,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -374,7 +374,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -384,7 +384,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -394,7 +394,7 @@
     "key": "oecd",
     "value": 87.848,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -404,7 +404,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -414,7 +414,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -424,7 +424,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -434,7 +434,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -444,7 +444,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -454,7 +454,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -464,7 +464,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -474,7 +474,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -484,7 +484,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -494,7 +494,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -504,7 +504,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -514,7 +514,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -524,7 +524,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -534,7 +534,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -542,19 +542,19 @@
   {
     "iso3": "KOR",
     "key": "oecd",
-    "value": 88.369,
-    "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "value": 89.83,
+    "year": 2025,
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
-    "flags": null
+    "flags": "P"
   },
   {
     "iso3": "PHL",
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -564,7 +564,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -574,7 +574,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -584,7 +584,7 @@
     "key": "oecd",
     "value": 2.533,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -594,7 +594,7 @@
     "key": "oecd",
     "value": 56.492,
     "year": 2024,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -604,7 +604,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -614,7 +614,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -624,7 +624,7 @@
     "key": "oecd",
     "value": 3.997,
     "year": 2023,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "ok",
     "flags": null
@@ -634,7 +634,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null
@@ -644,7 +644,7 @@
     "key": "oecd",
     "value": null,
     "year": null,
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2024&format=csvfile",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_SHA@DF_SHA,1.1/.A.EXP_HEALTH.USD_PPP_PS._T._Z.HC52._T._T._Z._Z.V?startPeriod=2020&endPeriod=2025&format=csvfile",
     "retrieved": "2026-12-12",
     "status": "missing",
     "flags": null

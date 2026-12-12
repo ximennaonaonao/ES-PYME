@@ -1,6 +1,6 @@
 # Años naturales. Para WDI y OCDE se usa la última observación dentro de la ventana.
 start: 2020
-end: 2024
+end: 2025
 trade_year: 2024
 
 # Códigos entre comillas, de 2, 4 o 6 cifras. El punto es opcional.

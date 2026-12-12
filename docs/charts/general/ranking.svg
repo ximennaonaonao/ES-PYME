@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="790" viewBox="0 0 1160 790" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Mercados con mayor atractivo · Todos los sectores</title>
+<desc id="description">Índice de 0 a 100 puntos. Una puntuación más alta indica mayor atractivo relativo. 56 destinos evaluados.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="52" y="52" text-anchor="start" font-size="24" font-weight="700" fill="#008979">Atlas</text>
+<line x1="130" y1="32" x2="130" y2="57" stroke="#dce5eb" stroke-width="1"/>
+<text x="153" y="51" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Todos los sectores</text>
+<text x="1108" y="51" text-anchor="end" font-size="16" font-weight="400" fill="#586e80">56 destinos evaluados</text>
+<text x="52" y="109" text-anchor="start" font-size="35" font-weight="700" fill="#142637">Mercados con mayor atractivo</text>
+<text x="52" y="145" text-anchor="start" font-size="18" font-weight="400" fill="#586e80">Índice de 0 a 100 puntos. Una puntuación más alta indica mayor atractivo relativo.</text>
+<line x1="52" y1="171" x2="1108" y2="171" stroke="#dce5eb" stroke-width="1"/>
+<line x1="52" y1="700" x2="1108" y2="700" stroke="#dce5eb" stroke-width="1"/>
+<text x="1108" y="748" text-anchor="end" font-size="15" font-weight="400" fill="#586e80">Datos del Banco Mundial (WDI) y UN Comtrade</text>
+<text x="52" y="204" text-anchor="start" font-size="15" font-weight="700" fill="#586e80">Puesto</text>
+<text x="128" y="204" text-anchor="start" font-size="15" font-weight="700" fill="#586e80">Mercado</text>
+<text x="1108" y="204" text-anchor="end" font-size="15" font-weight="700" fill="#586e80">Índice</text>
+<text x="390" y="204" text-anchor="middle" font-size="15" font-weight="400" fill="#586e80">0</text>
+<line x1="390" y1="220" x2="390" y2="700" stroke="#dce5eb" stroke-width="1"/>
+<text x="510" y="204" text-anchor="middle" font-size="15" font-weight="400" fill="#586e80">20</text>
+<line x1="510" y1="220" x2="510" y2="700" stroke="#dce5eb" stroke-width="1"/>
+<text x="630" y="204" text-anchor="middle" font-size="15" font-weight="400" fill="#586e80">40</text>
+<line x1="630" y1="220" x2="630" y2="700" stroke="#dce5eb" stroke-width="1"/>
+<text x="750" y="204" text-anchor="middle" font-size="15" font-weight="400" fill="#586e80">60</text>
+<line x1="750" y1="220" x2="750" y2="700" stroke="#dce5eb" stroke-width="1"/>
+<text x="870" y="204" text-anchor="middle" font-size="15" font-weight="400" fill="#586e80">80</text>
+<line x1="870" y1="220" x2="870" y2="700" stroke="#dce5eb" stroke-width="1"/>
+<text x="990" y="204" text-anchor="middle" font-size="15" font-weight="400" fill="#586e80">100</text>
+<line x1="990" y1="220" x2="990" y2="700" stroke="#dce5eb" stroke-width="1"/>
+<text x="77" y="250" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">1</text>
+<text x="128" y="250" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Alemania</text>
+<rect x="390" y="235" width="566.6032" height="18" rx="3" fill="#008979"><title>UE-27 · 94,43386072</title></rect>
+<text x="1108" y="250" text-anchor="end" font-size="19" font-weight="700" fill="#142637">94,43</text>
+<text x="77" y="298" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">2</text>
+<text x="128" y="298" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Países Bajos</text>
+<rect x="390" y="283" width="527.6355" height="18" rx="3" fill="#008979"><title>UE-27 · 87,93924981</title></rect>
+<text x="1108" y="298" text-anchor="end" font-size="19" font-weight="700" fill="#142637">87,94</text>
+<text x="77" y="346" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">3</text>
+<text x="128" y="346" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Francia</text>
+<rect x="390" y="331" width="525.1339" height="18" rx="3" fill="#008979"><title>UE-27 · 87,52230868</title></rect>
+<text x="1108" y="346" text-anchor="end" font-size="19" font-weight="700" fill="#142637">87,52</text>
+<text x="77" y="394" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">4</text>
+<text x="128" y="394" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Japón</text>
+<rect x="390" y="379" width="501.7171" height="18" rx="3" fill="#4279df"><title>Asia · 83,61951897</title></rect>
+<text x="1108" y="394" text-anchor="end" font-size="19" font-weight="700" fill="#142637">83,62</text>
+<text x="77" y="442" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">5</text>
+<text x="128" y="442" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Italia</text>
+<rect x="390" y="427" width="499.3634" height="18" rx="3" fill="#008979"><title>UE-27 · 83,22723597</title></rect>
+<text x="1108" y="442" text-anchor="end" font-size="19" font-weight="700" fill="#142637">83,23</text>
+<text x="77" y="490" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">6</text>
+<text x="128" y="490" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Bélgica</text>
+<rect x="390" y="475" width="492.3539" height="18" rx="3" fill="#008979"><title>UE-27 · 82,05898655</title></rect>
+<text x="1108" y="490" text-anchor="end" font-size="19" font-weight="700" fill="#142637">82,06</text>
+<text x="77" y="538" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">7</text>
+<text x="128" y="538" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Austria</text>
+<rect x="390" y="523" width="487.5344" height="18" rx="3" fill="#008979"><title>UE-27 · 81,25573813</title></rect>
+<text x="1108" y="538" text-anchor="end" font-size="19" font-weight="700" fill="#142637">81,26</text>
+<text x="77" y="586" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">8</text>
+<text x="128" y="586" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Suecia</text>
+<rect x="390" y="571" width="483.0536" height="18" rx="3" fill="#008979"><title>UE-27 · 80,50892776</title></rect>
+<text x="1108" y="586" text-anchor="end" font-size="19" font-weight="700" fill="#142637">80,51</text>
+<text x="77" y="634" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">9</text>
+<text x="128" y="634" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Corea del Sur</text>
+<rect x="390" y="619" width="478.8006" height="18" rx="3" fill="#4279df"><title>Asia · 79,80009541</title></rect>
+<text x="1108" y="634" text-anchor="end" font-size="19" font-weight="700" fill="#142637">79,80</text>
+<text x="77" y="682" text-anchor="middle" font-size="17" font-weight="700" fill="#586e80">10</text>
+<text x="128" y="682" text-anchor="start" font-size="18" font-weight="700" fill="#142637">Singapur</text>
+<rect x="390" y="667" width="475.1954" height="18" rx="3" fill="#4279df"><title>Asia · 79,19922821</title></rect>
+<text x="1108" y="682" text-anchor="end" font-size="19" font-weight="700" fill="#142637">79,20</text>
+<rect x="52" y="735" width="14" height="14" rx="3" fill="#008979"/>
+<text x="74" y="748" text-anchor="start" font-size="15" font-weight="400" fill="#142637">UE-27</text>
+<rect x="163" y="735" width="14" height="14" rx="3" fill="#e98832"/>
+<text x="185" y="748" text-anchor="start" font-size="15" font-weight="400" fill="#142637">América Latina</text>
+<rect x="343" y="735" width="14" height="14" rx="3" fill="#9957cc"/>
+<text x="365" y="748" text-anchor="start" font-size="15" font-weight="400" fill="#142637">CCG</text>
+<rect x="430" y="735" width="14" height="14" rx="3" fill="#4279df"/>
+<text x="452" y="748" text-anchor="start" font-size="15" font-weight="400" fill="#142637">Asia</text>
+</svg>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00796b">
+  <meta name="description" content="Selección de mercados de exportación para pymes españolas de robótica, tecnología asistiva y dispositivos inteligentes.">
+  <title>Atlas · Selección de mercados</title>
+  <link rel="icon" type="image/svg+xml" href="atlas.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap head">
+      <a class="brand" href="#mercados"><img src="atlas.svg" width="36" height="36" alt="">Atlas</a>
+      <nav aria-label="Secciones">
+        <a href="#mercados" data-page="mercados"><i data-icon="compass"></i>Explorador</a>
+        <a href="#sensibilidad" data-page="sensibilidad"><i data-icon="sliders"></i>Sensibilidad</a>
+        <a href="#metodologia" data-page="metodologia"><i data-icon="book"></i>Metodología</a>
+      </nav>
+      <a class="primary" id="download" href="markets.csv" download><i data-icon="download"></i>Descargar CSV</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Activa JavaScript para explorar el panel o descarga el CSV desde la cabecera.</noscript>
+    <div class="intro">
+      <div>
+        <h1 id="title">Atractivo de mercados</h1>
+        <p id="subtitle" aria-live="polite"></p>
+      </div>
+      <span class="date"><i data-icon="calendar"></i><span id="asof"></span></span>
+    </div>
+    <div class="controls">
+      <div id="sectors" class="segmented" role="group" aria-label="Sector"></div>
+      <label class="picker" id="region-picker"><i data-icon="globe"></i>
+        <select id="region" aria-label="Región"><option value="">Todas las regiones</option></select>
+        <i data-icon="down"></i>
+      </label>
+    </div>
+    <div id="warning" hidden role="alert"></div>
+
+    <section id="view-mercados" aria-label="Explorador de mercados">
+      <div class="visuals">
+        <section class="panel plot">
+          <div class="panelhead">
+            <h2>Mapa de oportunidades <button id="info" class="icon" aria-label="Cómo leer el gráfico" aria-expanded="false"><i data-icon="info"></i></button></h2>
+            <div class="legend" id="legend"></div>
+          </div>
+          <div id="plot-help" hidden>El eje horizontal muestra el PIB por habitante en escala logarítmica. La altura indica el atractivo y el tamaño refleja el valor importado de los códigos seleccionados. Abre un punto para consultar sus fuentes. España se incluye como referencia.</div>
+          <div class="graph" id="scatter"></div>
+          <div class="plot-caption"><i data-icon="bubbles"></i><span id="size-note"></span></div>
+        </section>
+        <section class="panel leaders">
+          <div class="panelhead">
+            <h2>Mercados líderes</h2>
+            <a class="textlink" id="all" href="#tabla">Ver todos <i data-icon="arrowdown"></i></a>
+          </div>
+          <div id="top"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-sensibilidad" hidden aria-label="Simulación de pesos">
+      <div class="panel simulator">
+        <div class="panelhead">
+          <h2>Variación de un peso</h2>
+          <div class="sim-controls">
+            <label class="picker"><select id="variable" aria-label="Indicador"></select><i data-icon="down"></i></label>
+            <div id="changes" class="segmented" role="group" aria-label="Cambio relativo">
+              <button data-change="-20">−20 %</button><button data-change="20">+20 %</button>
+            </div>
+          </div>
+        </div>
+        <p id="experiment"></p>
+        <div id="movers"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="tabla" aria-labelledby="tabletitle">
+      <div class="tablehead">
+        <h2><span id="tabletitle">Clasificación</span><span id="count"></span></h2>
+        <label class="search"><i data-icon="search"></i><input id="query" type="search" aria-label="Buscar mercado" placeholder="Buscar mercado…" autocomplete="off"></label>
+      </div>
+      <div class="tablewrap"><table><thead id="columns"></thead><tbody id="results"></tbody></table></div>
+      <div class="pagination"><span id="range" aria-live="polite"></span>
+        <div id="pages"></div>
+      </div>
+    </section>
+    <div id="notes"></div>
+    <section id="view-metodologia" hidden aria-label="Método y fuentes"></section>
+    <footer>
+      <div><strong>Atlas</strong> <span>Selección de mercados para pymes españolas</span></div>
+      <div id="chart-downloads"></div>
+    </footer>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <button class="close icon" aria-label="Cerrar ficha" autofocus><i data-icon="close"></i></button>
+    <div id="sheet"></div>
+  </dialog>
+  <div id="tooltip" hidden></div>
+</body>
+</html>

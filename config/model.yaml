@@ -1,0 +1,38 @@
+# Años naturales. Para WDI y OCDE se usa la última observación dentro de la ventana.
+start: 2020
+end: 2024
+trade_year: 2024
+
+# Códigos entre comillas, de 2, 4 o 6 cifras. El punto es opcional.
+# El peso de importaciones se reparte en proporción a "share" entre los
+# códigos del perfil. En el perfil general se incluyen todos.
+hs:
+  "8479.50":
+    label: Robots industriales
+    sector: robotica
+    share: 18
+  "9021":
+    label: Ortopedia, prótesis y ayudas
+    sector: asistiva
+    share: 17
+  "8543":
+    label: Aparatos eléctricos con función propia
+    sector: dispositivos
+    share: 10
+
+# Pesos relativos, normalizados en cada perfil. Cero excluye el indicador.
+# gdp = PIB/hab.; age65 = % de 65+; health = gasto sanitario en % del PIB;
+# customs y logistics = LPI de aduanas y LPI global; imports = demanda por HS.
+profiles:
+  general:
+    label: Todos los sectores
+    weights: {gdp: 20, age65: 10, health: 10, customs: 10, logistics: 5, imports: 45}
+  robotica:
+    label: Robótica
+    weights: {gdp: 25, age65: 0, health: 0, customs: 12, logistics: 8, imports: 55}
+  asistiva:
+    label: Tecnología asistiva
+    weights: {gdp: 15, age65: 20, health: 15, customs: 6, logistics: 4, imports: 40}
+  dispositivos:
+    label: Dispositivos inteligentes
+    weights: {gdp: 30, age65: 0, health: 0, customs: 15, logistics: 10, imports: 45}

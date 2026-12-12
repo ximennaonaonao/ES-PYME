@@ -1,0 +1,71 @@
+name: Atlas · Actualizar y publicar
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 5 1 * *'
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: Consultar las API oficiales y guardar una nueva edición
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atlas-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Descargar la nueva edición
+        if: github.event_name == 'schedule' || inputs.refresh
+        run: python -m mercados.monthly
+      - name: Reproducir y validar todos los perfiles
+        run: |
+          python -m mercados
+          python -m unittest discover -s tests -v
+          python -m mercados.verify
+      - name: Conservar la edición validada en el historial
+        run: |
+          git add -- config/model.yaml data docs
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Actualizar edición de Atlas · $(date -u +%F)"
+            git push origin HEAD:main
+          fi
+      - name: Empaquetar el sitio
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

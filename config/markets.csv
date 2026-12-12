@@ -1,0 +1,66 @@
+iso3,iso2,market,region
+DEU,DE,Alemania,UE-27
+AUT,AT,Austria,UE-27
+BEL,BE,Bélgica,UE-27
+BGR,BG,Bulgaria,UE-27
+CYP,CY,Chipre,UE-27
+HRV,HR,Croacia,UE-27
+DNK,DK,Dinamarca,UE-27
+SVK,SK,Eslovaquia,UE-27
+SVN,SI,Eslovenia,UE-27
+ESP,ES,España,UE-27
+EST,EE,Estonia,UE-27
+FIN,FI,Finlandia,UE-27
+FRA,FR,Francia,UE-27
+GRC,GR,Grecia,UE-27
+HUN,HU,Hungría,UE-27
+IRL,IE,Irlanda,UE-27
+ITA,IT,Italia,UE-27
+LVA,LV,Letonia,UE-27
+LTU,LT,Lituania,UE-27
+LUX,LU,Luxemburgo,UE-27
+MLT,MT,Malta,UE-27
+NLD,NL,Países Bajos,UE-27
+POL,PL,Polonia,UE-27
+PRT,PT,Portugal,UE-27
+CZE,CZ,Chequia,UE-27
+ROU,RO,Rumanía,UE-27
+SWE,SE,Suecia,UE-27
+ARG,AR,Argentina,América Latina
+BOL,BO,Bolivia,América Latina
+BRA,BR,Brasil,América Latina
+CHL,CL,Chile,América Latina
+COL,CO,Colombia,América Latina
+CRI,CR,Costa Rica,América Latina
+CUB,CU,Cuba,América Latina
+ECU,EC,Ecuador,América Latina
+SLV,SV,El Salvador,América Latina
+GTM,GT,Guatemala,América Latina
+HTI,HT,Haití,América Latina
+HND,HN,Honduras,América Latina
+MEX,MX,México,América Latina
+NIC,NI,Nicaragua,América Latina
+PAN,PA,Panamá,América Latina
+PRY,PY,Paraguay,América Latina
+PER,PE,Perú,América Latina
+DOM,DO,República Dominicana,América Latina
+URY,UY,Uruguay,América Latina
+VEN,VE,Venezuela,América Latina
+SAU,SA,Arabia Saudí,CCG
+BHR,BH,Baréin,CCG
+ARE,AE,Emiratos Árabes Unidos,CCG
+KWT,KW,Kuwait,CCG
+OMN,OM,Omán,CCG
+QAT,QA,Catar,CCG
+CHN,CN,China,Asia
+KOR,KR,Corea del Sur,Asia
+PHL,PH,Filipinas,Asia
+HKG,HK,Hong Kong,Asia
+IND,IN,India,Asia
+IDN,ID,Indonesia,Asia
+JPN,JP,Japón,Asia
+MYS,MY,Malasia,Asia
+SGP,SG,Singapur,Asia
+THA,TH,Tailandia,Asia
+VNM,VN,Vietnam,Asia
+PAK,PK,Pakistán,Asia
